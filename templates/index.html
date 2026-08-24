@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hero PO Amendment Tracker</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="brand">HERO PO AMENDMENT TRACKER</div>
+    <div class="sub">Online PDF → Excel Processing Portal</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Upload Hero PO ZIP</h2>
+      <div id="dropZone" class="drop-zone">
+        <div class="icon">📁</div>
+        <div><strong>Drag & Drop ZIP file here</strong></div>
+        <div class="muted">or</div>
+        <label class="browse">Choose ZIP File
+          <input id="fileInput" type="file" accept=".zip">
+        </label>
+        <div id="fileName" class="file-name"></div>
+      </div>
+
+      <button id="processBtn" class="primary" disabled>UPLOAD & PROCESS</button>
+
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Processing</span><span id="percent">0%</span></div>
+        <div class="progress"><div id="bar"></div></div>
+      </div>
+
+      <div id="message" class="message">Please select a ZIP file.</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><span>PDFs Found</span><b id="total">0</b></div>
+      <div class="stat"><span>Processed</span><b id="processed">0</b></div>
+      <div class="stat"><span>Records</span><b id="records">0</b></div>
+      <div class="stat"><span>Failed</span><b id="failed">0</b></div>
+    </section>
+
+    <button id="downloadBtn" class="download" disabled>⬇ DOWNLOAD EXCEL TRACKER</button>
+    <button id="resetBtn" class="reset">RESET</button>
+  </main>
+
+  <footer>Your files are processed securely by the portal server.</footer>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
